@@ -1,0 +1,10 @@
+# Dan danh sach link TikTok va Douyin de kiem thu tai hang loat
+# Moi dong la mot link video hoac link kenh nguoi dung
+
+# Vi du link TikTok:
+# https://www.tiktok.com/@username/video/1234567890123456789
+# https://vt.tiktok.com/ZS123456/
+
+# Vi du link Douyin:
+# https://www.douyin.com/video/1234567890123456789
+# https://v.douyin.com/abcde12/
